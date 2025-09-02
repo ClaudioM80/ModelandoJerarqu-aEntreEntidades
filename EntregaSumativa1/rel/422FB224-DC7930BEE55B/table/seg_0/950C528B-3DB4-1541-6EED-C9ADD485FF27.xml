@@ -1,0 +1,96 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="950C528B-3DB4-1541-6EED-C9ADD485FF27" name="APODERADO">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-01 22:48:47 UTC</createdTime>
+<generatorID>23B6F964-9143-D033-4E6B-B2462F732697</generatorID>
+<ownerDesignName>EntregaSumativa1</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="rut_apoderado" id="1853E060-2E8F-F491-D8A5-B3ADAC3D66F3">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-01 22:48:47 UTC</createdTime>
+<generatorID>98F74EDC-295D-9CD8-9581-14B3532D5BFE</generatorID>
+<ownerDesignName>EntregaSumativa1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre" id="13A3502E-FEFC-BC92-5434-EF6D51354F57">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-01 22:48:47 UTC</createdTime>
+<generatorID>8BB0A916-BB32-CCAA-2D3F-FBDEF1EB45B2</generatorID>
+<ownerDesignName>EntregaSumativa1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>150 CHAR</dataTypeSize>
+<ownDataTypeParameters>150 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="telefono" id="9E396B9E-9571-22FC-2C56-3AB1D03C08DF">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-01 22:48:47 UTC</createdTime>
+<generatorID>F1E4E73A-8932-E35E-88B5-01AE0983653D</generatorID>
+<ownerDesignName>EntregaSumativa1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="relacion" id="05274CE6-000E-D854-FB91-3AD3BFA4F102">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-01 22:48:47 UTC</createdTime>
+<generatorID>2C9CFABD-2837-EC38-0F55-4DD66CF5DA4F</generatorID>
+<ownerDesignName>EntregaSumativa1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>150 CHAR</dataTypeSize>
+<ownDataTypeParameters>150 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="rut" id="F9D983EB-E3EE-92B4-E7B2-AE5713478EFF">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-02 00:32:40 UTC</createdTime>
+<generatorID>DA066E02-7E5E-2995-9792-988E92A3B822</generatorID>
+<ownerDesignName>EntregaSumativa1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="15317F11-8362-DA90-C89F-BB8D8220EDE9" referredColumn="326D92A6-3EC9-E70B-3EF3-B5BE3B90C824"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="BB2AB1F2-AD2C-BA6E-F3C7-50A011A852D2" name="APODERADO_rut_UN">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-02 00:32:40 UTC</createdTime>
+<generatorID>B5CA2E9E-D89C-5B63-5AB9-80DA99573EBB</generatorID>
+<ownerDesignName>EntregaSumativa1</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F9D983EB-E3EE-92B4-E7B2-AE5713478EFF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="9C0B28F3-30AE-1663-6280-4FC934789073" name="APODERADO_RESIDENTE_FK">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-02 00:32:40 UTC</createdTime>
+<generatorID>EA3B7FD8-EB32-0DFD-BA85-720DCB009EB4</generatorID>
+<ownerDesignName>EntregaSumativa1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F9D983EB-E3EE-92B4-E7B2-AE5713478EFF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

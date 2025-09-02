@@ -1,0 +1,85 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="735F987C-CEA7-C463-A220-6EC87871A4EF" name="RESIDENCIA">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-01 17:39:13 UTC</createdTime>
+<ownerDesignName>EntregaSumativa1</ownerDesignName>
+<engineerTo>
+<item key="422FB224-38C0-1069-5BA4-DC7930BEE55B" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_residencia" id="D213815D-F128-CC7B-F539-C75C38BF571C">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-01 18:31:15 UTC</createdTime>
+<ownerDesignName>EntregaSumativa1</ownerDesignName>
+<engineerTo>
+<item key="422FB224-38C0-1069-5BA4-DC7930BEE55B" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre" id="82AB817E-ACB3-F2F6-A4E8-B1016B2C7226">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-01 18:31:52 UTC</createdTime>
+<ownerDesignName>EntregaSumativa1</ownerDesignName>
+<engineerTo>
+<item key="422FB224-38C0-1069-5BA4-DC7930BEE55B" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="direccion" id="30506A90-8FC5-A9C9-6024-94C89454B0D6">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-01 18:32:04 UTC</createdTime>
+<ownerDesignName>EntregaSumativa1</ownerDesignName>
+<engineerTo>
+<item key="422FB224-38C0-1069-5BA4-DC7930BEE55B" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="comuna" id="119D019C-1969-5309-9463-B49F1AF0D8CB">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-01 18:32:22 UTC</createdTime>
+<ownerDesignName>EntregaSumativa1</ownerDesignName>
+<engineerTo>
+<item key="422FB224-38C0-1069-5BA4-DC7930BEE55B" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="0F68B89B-E324-BAF9-2DAE-D1F758C092BA" name="RESIDENCIA PK">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-01 18:31:44 UTC</createdTime>
+<ownerDesignName>EntregaSumativa1</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="422FB224-38C0-1069-5BA4-DC7930BEE55B" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>D213815D-F128-CC7B-F539-C75C38BF571C</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,169 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="C5C2902D-6B90-F2AF-0876-D9D463968E2B" name="CONTRATO">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-01 22:48:47 UTC</createdTime>
+<generatorID>AF349772-A6D9-5BDE-5DEF-1A0EABDC00EB</generatorID>
+<ownerDesignName>EntregaSumativa1</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_contrato" id="1B90695C-7906-E0D0-40AE-04E7A2303BF5">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-01 22:48:47 UTC</createdTime>
+<generatorID>703D4A8D-C18C-C654-A582-BD743BF8D9B1</generatorID>
+<ownerDesignName>EntregaSumativa1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_inicio" id="BD920361-4B93-61C0-3DA0-6F3D1417830D">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-01 22:48:47 UTC</createdTime>
+<generatorID>6B803B07-4F8A-128B-52D6-B862FF369B0C</generatorID>
+<ownerDesignName>EntregaSumativa1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_termino" id="8B019DBC-64BB-AA70-5046-FC01FE2D7618">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-01 22:48:47 UTC</createdTime>
+<generatorID>B84B676D-0071-1491-A468-96570DEA8A3B</generatorID>
+<ownerDesignName>EntregaSumativa1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tipofinanciamiento" id="29A03A63-EA42-BC39-B8A2-A0E0FCC3B1C4">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-01 22:48:47 UTC</createdTime>
+<generatorID>49012A51-2AC9-719E-4099-E789EB663770</generatorID>
+<ownerDesignName>EntregaSumativa1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="rutaApoderado" id="424CB64A-B0BF-873A-7CA5-D40573DAF103">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-01 22:48:47 UTC</createdTime>
+<generatorID>021064E4-2168-DC05-FA53-96DB0541A41C</generatorID>
+<ownerDesignName>EntregaSumativa1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="APODERADO_APODERADO_ID" id="9CDCAEA8-6CD8-4086-ADFC-5B1E8F012653">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-01 22:48:47 UTC</createdTime>
+<ownerDesignName>EntregaSumativa1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="RESIDENCIA_id_residencia" id="7E42410C-613C-36C0-FD2D-E3D3EA0B8198">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-01 23:34:24 UTC</createdTime>
+<generatorID>DF372BA9-6EAC-7553-BDA0-41B4D42A793B</generatorID>
+<ownerDesignName>EntregaSumativa1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="4F1FE454-5737-0496-54D3-CBF24E3A7E0E" referredColumn="F2022485-07FF-D154-4660-DF4FF8B28ABE"/>
+</associations>
+</Column>
+<Column name="ANEXO_ANEXO_ID" id="67296A0D-E5EA-DD43-4FE8-A845DBCEF9D4">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-01 23:34:24 UTC</createdTime>
+<ownerDesignName>EntregaSumativa1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="C2C8671B-7F2B-0E18-F134-0067691E6C84" referredColumn="1A577619-16C0-1DE5-0A04-F9A6916FC593"/>
+</associations>
+</Column>
+<Column name="APODERADO_rut" id="612E3479-AEDD-1C6A-5655-BA43D9A4EEE0">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-02 00:32:40 UTC</createdTime>
+<generatorID>F413AA2F-6BAF-362C-E746-88E12746E597</generatorID>
+<ownerDesignName>EntregaSumativa1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="5D2E6486-EAC6-BF7C-29B2-19DA2C0C543A" referredColumn="F9D983EB-E3EE-92B4-E7B2-AE5713478EFF"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="DEB2A7A9-D8EE-DFA9-D749-665C5368B166" name="CONTRATO__IDX">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-01 23:34:24 UTC</createdTime>
+<ownerDesignName>EntregaSumativa1</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>DE3D8ACF-4DED-BABE-99E8-69C9DC9F5D02</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="7E42410C-613C-36C0-FD2D-E3D3EA0B8198"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="DBCB87FC-AFAD-76F0-4423-87257B72DEA3" name="CONTRATO_ANEXO_FK">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-01 23:34:24 UTC</createdTime>
+<generatorID>2E53CCF9-BCCA-C759-B8CC-BD7C4DF31B01</generatorID>
+<ownerDesignName>EntregaSumativa1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="67296A0D-E5EA-DD43-4FE8-A845DBCEF9D4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="ED62438A-DC23-0317-C875-4FDAC4230DC1" name="CONTRATO_RESIDENCIA_FK">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-01 23:34:24 UTC</createdTime>
+<generatorID>DE3D8ACF-4DED-BABE-99E8-69C9DC9F5D02</generatorID>
+<ownerDesignName>EntregaSumativa1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7E42410C-613C-36C0-FD2D-E3D3EA0B8198"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="156FD716-F319-D7E9-4CB4-80B6479A6AF9" name="CONTRATO_APODERADO_FK">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-02 00:32:40 UTC</createdTime>
+<generatorID>AA6C6D1C-4231-E25C-B28E-363EFF237E08</generatorID>
+<ownerDesignName>EntregaSumativa1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="612E3479-AEDD-1C6A-5655-BA43D9A4EEE0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_4" directorySegmentName="seg_0" id="CD802153-2E19-F0BC-93EE-6A52181ECE82">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-01 18:51:24 UTC</createdTime>
+<ownerDesignName>EntregaSumativa1</ownerDesignName>
+<engineerTo>
+<item key="422FB224-38C0-1069-5BA4-DC7930BEE55B" value="true"/>
+</engineerTo>
+<sourcePk>B5CA2E9E-D89C-5B63-5AB9-80DA99573EBB</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>3C3DEB47-E591-9577-3919-8D0FA19428B7</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>2231491A-38F3-8306-C852-5AB3B2A509E1</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

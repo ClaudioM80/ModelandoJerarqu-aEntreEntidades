@@ -1,0 +1,13 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKArc class="oracle.dbtools.crest.model.design.relational.FKArc" directorySegmentName="seg_0" id="84C54EAB-4D45-9E6C-4F50-D6F1FD6548E5" name="FKArc_1">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-02 00:32:40 UTC</createdTime>
+<ownerDesignName>EntregaSumativa1</ownerDesignName>
+<mandatory>false</mandatory>
+<reverseArc>true</reverseArc>
+<table>F861B372-F7FE-5984-AF41-43F809C0E209</table>
+<fkeys>
+<fkeyID>10798B75-58BF-59DE-1ED0-98E6A428CD1A</fkeyID>
+<fkeyID>90EBD616-F8CC-7BED-CE98-4E35F98DCD8E</fkeyID>
+</fkeys>
+</FKArc>

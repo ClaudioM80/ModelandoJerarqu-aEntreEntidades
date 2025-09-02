@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="C2C8671B-7F2B-0E18-F134-0067691E6C84" containerWithKeyObject="C5C2902D-6B90-F2AF-0876-D9D463968E2B" localFKIndex="DBCB87FC-AFAD-76F0-4423-87257B72DEA3" name="CONTRATO_ANEXO_FK">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-01 23:34:24 UTC</createdTime>
+<generatorID>2E53CCF9-BCCA-C759-B8CC-BD7C4DF31B01</generatorID>
+<ownerDesignName>EntregaSumativa1</ownerDesignName>
+<referredTableLongName>ANEXO</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>2A3D0A96-45C4-486F-3A9F-1295509A7589</referredTableID>
+<keyObject>2CB25A35-5AE2-9A83-7DCC-C1F2766EE29D</keyObject>
+<referredKeyID>2CB25A35-5AE2-9A83-7DCC-C1F2766EE29D</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>ANEXO_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

@@ -1,0 +1,80 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="F861B372-F7FE-5984-AF41-43F809C0E209" name="PERSONA">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-01 22:48:47 UTC</createdTime>
+<generatorID>3C3DEB47-E591-9577-3919-8D0FA19428B7</generatorID>
+<ownerDesignName>EntregaSumativa1</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="rut" id="A259EBAC-B04F-D3BE-ADD0-08B1FE8B8BFF">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-01 22:48:47 UTC</createdTime>
+<generatorID>DA066E02-7E5E-2995-9792-988E92A3B822</generatorID>
+<ownerDesignName>EntregaSumativa1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre" id="D1569279-E1AB-7F62-1E5C-D3F528B367EA">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-01 22:48:47 UTC</createdTime>
+<generatorID>F9795B5F-9C49-42ED-1A8E-831A7115DE71</generatorID>
+<ownerDesignName>EntregaSumativa1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="edad" id="B3219079-8639-5092-1E18-6A446CBBE7DC">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-01 22:48:47 UTC</createdTime>
+<generatorID>BA0C8D01-C25D-B328-3686-766EB2B45955</generatorID>
+<ownerDesignName>EntregaSumativa1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="autonomia" id="BDC5A818-C7F5-9671-8DD1-519311C3BCBB">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-01 22:48:47 UTC</createdTime>
+<generatorID>53B8BA94-6A9A-465C-DD0B-F43F3138378B</generatorID>
+<ownerDesignName>EntregaSumativa1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tipo_temporal/permanente" id="6659638F-F75E-9241-FE25-387D85D4ACCE">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-01 22:48:47 UTC</createdTime>
+<generatorID>3CA36736-2FB0-7062-A36C-E495F0F3AA38</generatorID>
+<ownerDesignName>EntregaSumativa1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="C4778A53-F13D-87B8-7772-E096158533A6" name="PERSONA_PK">
+<createdBy>claudiomorales</createdBy>
+<createdTime>2025-09-01 22:48:47 UTC</createdTime>
+<generatorID>B5CA2E9E-D89C-5B63-5AB9-80DA99573EBB</generatorID>
+<ownerDesignName>EntregaSumativa1</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A259EBAC-B04F-D3BE-ADD0-08B1FE8B8BFF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
